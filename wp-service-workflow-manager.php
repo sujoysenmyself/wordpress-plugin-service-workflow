@@ -3,7 +3,7 @@
  * Plugin Name: WP Service Workflow Manager
  * Description: Create reusable service workflows, assign jobs to technicians, collect field evidence, and track completion from WordPress.
  * Version: 1.0.0
- * Author: OpenAI
+ * Author: Sujoy Sen
  * License: GPL-2.0-or-later
  * Text Domain: wp-service-workflow-manager
  */
